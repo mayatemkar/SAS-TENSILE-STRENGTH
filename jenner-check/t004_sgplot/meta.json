@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sgplot",
+  "source_file": "tensile strength code.sas",
+  "source_blob_sha": "4d7e5674a6ed507040cc5d74a9284a9a422ca234",
+  "source_commit": "f806cdf39b233a53924a4352d5df18951e363315",
+  "notes": "PROC SGPLOT step from the original script (scatter + regression overlay of TensileStrength vs Thickness, grouped by Formulation). Same 12-row inline dataset as the original. No path edits needed for this step; produces PNG/SVG plot files rather than a text listing."
+}

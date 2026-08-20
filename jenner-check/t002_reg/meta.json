@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_reg",
+  "source_file": "tensile strength code.sas",
+  "source_blob_sha": "4d7e5674a6ed507040cc5d74a9284a9a422ca234",
+  "source_commit": "f806cdf39b233a53924a4352d5df18951e363315",
+  "notes": "PROC REG step from the original script (TensileStrength regressed on Thickness, Temperature, Humidity). Same 12-row inline dataset as the original. No path edits needed for this step; it ran unmodified against the shared dataset block."
+}

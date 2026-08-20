@@ -1,0 +1,23 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: TensileStrength                                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3        16.14903      5.38301      7.36    0.0109
+Error                   8         5.84764      0.73095                    
+Corrected Total        11        21.99667                                 
+
+Root MSE           0.85496    R-Square            0.7342
+Dependent Mean      13.98333    Adj R-Sq            0.6345
+Coeff Var          6.11413
+
+                        Parameter Estimates                        
+
+Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+-----------  --------  --------  --------------  --------  --------
+Intercept           1  24.38611         7.33736      3.32    0.0105
+Thickness           1   1.87500         3.02274      0.62    0.5523
+Temperature         1  -0.04222         0.11922     -0.35    0.7324
+Humidity            1  -0.17556         0.06684     -2.63    0.0303
+

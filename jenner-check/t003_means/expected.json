@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-20T10:00:00Z",
+  "_captured_run_id": "r_f5abd397ec8c463bbbdf19fed2c0fa2e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote tensile_strength (12 rows, 6 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

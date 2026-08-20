@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_glm_anova",
+  "source_file": "tensile strength code.sas",
+  "source_blob_sha": "4d7e5674a6ed507040cc5d74a9284a9a422ca234",
+  "source_commit": "f806cdf39b233a53924a4352d5df18951e363315",
+  "notes": "PROC GLM step from the original script (ANOVA with Formulation class + Thickness/Temperature/Humidity interactions, Tukey post-hoc on Formulation means). Same 12-row inline dataset as the original. Dropped the original's ODS PDF FILE=\"/home/u63929176/...\" absolute local path so the step runs standalone; PROC options and model statement are unchanged. Design has aliased coefficients (expected for a saturated 3-way-interaction model on 12 obs, 4 formulation levels) so Jenner reports a WARNING and exit_code 1, matching real SAS 9.4 behavior for this design."
+}
