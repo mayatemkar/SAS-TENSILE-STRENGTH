@@ -1,0 +1,58 @@
+        The GLM Procedure         
+     Class Level Information      
+
+Class          Levels  Values     
+-----------  --------  -----------
+Formulation         4  F1 F2 F3 F4
+
+Number of Observations Read        12
+Number of Observations Used        12
+
+                            The GLM Procedure                             
+                   Dependent Variable: tensilestrength                    
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   6        21.11167      3.51861     19.88    0.0024
+Error                   5         0.88500      0.17700                    
+Corrected Total        11        21.99667                                 
+
+R-Square  Coeff Var  Root MSE  TensileStrength Mean
+--------  ---------  --------  --------------------
+0.959767    3.00868  0.420714             13.983333
+
+Source                       DF  Type I SS  Mean Square   F Value    Pr > F
+---------------------  --------  ---------  -----------  --------  --------
+Formulation                   3   20.17000      6.72333     37.98    0.0007
+Thickness                     1    0.28125      0.28125      1.59    0.2631
+Thickness:Temperature         1    0.36920      0.36920      2.09    0.2083
+Thickness:Humidity            1    0.29121      0.29121      1.65    0.2558
+
+    Means for Effect: Formulation     
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+F1        13.43333   0.81445         3
+F2        15.56667   0.40415         3
+F3        14.76667   0.25166         3
+F4        12.16667   0.15275         3
+
+Tukey's Studentized Range (HSD) Test for TensileStrength
+
+                                             
+-----------------------------------  --------
+Alpha                                    0.05
+Error Degrees of Freedom                    5
+Error Mean Square                    0.177000
+Critical Value of Studentized Range   5.21832
+Minimum Significant Difference         1.2675
+
+Means with the same letter are not significantly different.
+
+Tukey Grouping      Mean         N  Formulation
+--------------  --------  --------  -----------
+A                15.5667         3  F2         
+A                14.7667         3  F3         
+B                13.4333         3  F1         
+B                12.1667         3  F4         
+
